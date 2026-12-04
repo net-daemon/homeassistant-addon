@@ -3,7 +3,7 @@
 NetDaemon provides capability to write home automations in C# for Home Assistant.
 This is the version 6 of the NetDaemon runtime using .NET 10.
 
-**If you are still running the 3.x, 4.x or 5.x version of NetDaemon, Please select correct version of the add-on. We are recommending users to upgrade to V6 asap.**
+**For .NET 11, upgrade to the separate NetDaemon V7 add-on.**
 
 ## Development environment
 
