@@ -1,6 +1,6 @@
 {
   "name": "NetDaemon V7 (.NET 11)",
-  "version": "26.48.0",
+  "version": "26.48.1",
   "slug": "netdaemon7",
   "description": "Write automations in C# for Home Assistant with NetDaemon V7 (.NET 11)",
   "url": "https://netdaemon.xyz",
